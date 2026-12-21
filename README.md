@@ -17,6 +17,7 @@ TOrganization-wide GitHub community health files, contribution and security guid
 - `CONTRIBUTING.md` — baseline contribution expectations.
 - `SECURITY.md` — baseline vulnerability-reporting guidance.
 - `profile/README.md` — public Fading Blade organization overview.
+- `REPOSITORY-METADATA.md` — canonical product names, suggested repository slugs, and concise GitHub descriptions.
 
 A repository may provide its own contribution or security policy. Project-specific instructions take precedence over these defaults.
 
