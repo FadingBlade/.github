@@ -23,13 +23,7 @@ A repository may provide its own contribution or security policy. Project-specif
 
 ---
 
-<div align="center">
-
-**FADING BLADE · SOFTWARE**
-
-[Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
-
-</div>
+---
 
 ---
 
