@@ -1,4 +1,4 @@
-# Fading Blade
+# FadingBlade
 
 <div align="center">
 
@@ -18,20 +18,20 @@ Our projects are designed to be understandable, maintainable, and useful outside
 
 | Project | Purpose |
 |---|---|
-| [Blade Control](https://github.com/FadingBlade/BladeControl) | Self-hosted infrastructure monitoring portal and lightweight device agents. |
-| [Blade Protocol One (BP1)](https://github.com/FadingBlade/BP1) | Browser-side encrypted website packaging and runtime protocol. |
-| [Blade Protocol One Proxy (BP1P)](https://github.com/FadingBlade/BP1P) | Portable client and trusted-node proxy system for approved web applications. |
-| [Blade Account Card (BAC)](https://github.com/FadingBlade/BAC) | File-based cryptographic identity and authentication system. |
+| [BladeControl](https://github.com/FadingBlade/BladeControl) | Self-hosted infrastructure monitoring portal and lightweight device agents. |
+| [BladeProtocolOne (BP1)](https://github.com/FadingBlade/BP1) | Browser-side encrypted website packaging and runtime protocol. |
+| [BladeProtocolOneProxy (BP1P)](https://github.com/FadingBlade/BP1P) | Portable client and trusted-node proxy system for approved web applications. |
+| [BladeAccountCard (BAC)](https://github.com/FadingBlade/BAC) | File-based cryptographic identity and authentication system. |
 | [BladeCore](https://github.com/FadingBlade/BladeCore) | Shared local foundation and tooling for Chromium-based browser extensions. |
 | [BladeOS](https://github.com/FadingBlade/BladeOS) | Ubuntu-based XFCE live Linux image with Fading Blade utilities. |
-| [Fading Blade Website](https://github.com/FadingBlade/BladeWeb) | Public organization website and project landing page. |
-| [Fading Blade Account Portal](https://github.com/FadingBlade/BladeWeb-ACCS-) | Branded wrapper for the Fading Blade account experience. |
-| [Blade Network Console](https://github.com/FadingBlade/BladeCNet) | Terminal network diagnostics and device discovery. |
-| [Blade Stats](https://github.com/FadingBlade/BladeStats) | Terminal system monitoring for CPU, memory, storage, and network activity. |
-| [Blade Notes](https://github.com/FadingBlade/BladeNotes) | Local terminal notes manager. |
-| [Blade List](https://github.com/FadingBlade/BladeList) | Offline-first terminal task manager. |
-| [Blade Chat](https://github.com/FadingBlade/BladeChat) | Local-network terminal chat. |
-| [Blade Wiper](https://github.com/FadingBlade/BladeWiper) | GitHub repository history and reference maintenance utility. |
+| [FadingBladeWebsite](https://github.com/FadingBlade/BladeWeb) | Public organization website and project landing page. |
+| [FadingBladeAccountPortal](https://github.com/FadingBlade/BladeWeb-ACCS-) | Branded wrapper for the Fading Blade account experience. |
+| [BladeNetworkConsole](https://github.com/FadingBlade/BladeCNet) | Terminal network diagnostics and device discovery. |
+| [BladeStats](https://github.com/FadingBlade/BladeStats) | Terminal system monitoring for CPU, memory, storage, and network activity. |
+| [BladeNotes](https://github.com/FadingBlade/BladeNotes) | Local terminal notes manager. |
+| [BladeList](https://github.com/FadingBlade/BladeList) | Offline-first terminal task manager. |
+| [BladeChat](https://github.com/FadingBlade/BladeChat) | Local-network terminal chat. |
+| [BladeWiper](https://github.com/FadingBlade/BladeWiper) | GitHub repository history and reference maintenance utility. |
 
 ## How we build
 
@@ -53,6 +53,6 @@ Browse the [Fading Blade repositories](https://github.com/orgs/FadingBlade/repos
 
 <div align="center">
 
-**Fading Blade** · Built independently. Documented clearly.
+**FadingBlade** · Built independently. Documented clearly.
 
 </div>
