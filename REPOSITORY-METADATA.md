@@ -20,9 +20,9 @@ Use the **Product name** as the README and UI-facing name. All product display n
 | `BladeOS` | BladeOS | `BladeOS` | Ubuntu-based XFCE live Linux image with Fading Blade utilities and hardened first-boot account defaults. |
 | `BladeWeb` | FadingBladeWebsite | `FadingBlade-Website` | Static public website for Fading Blade, featuring the organization overview and project directory. |
 | `BladeWeb-ACCS-` | FadingBladeAccountPortal | `Blade-Account-Portal` | Branded web wrapper for the Fading Blade account and identity service. |
-| `BP1` | BladeProtocolOne (BP1) | `Blade-Protocol-One` | Browser-side encrypted website packaging and runtime protocol with authenticated objects, integrity checks, and Service Worker delivery. |
-| `BP1P` | BladeProtocolOneProxy (BP1P) | `Blade-Protocol-One-Proxy` | Portable client and trusted-node proxy system for publishing approved web applications through signed directory manifests. |
-| `BAC` | BladeAccountCard (BAC) | `Blade-Account-Card` | File-based cryptographic identity system with encrypted credentials, browser-side challenge signing, and a Cloudflare Pages/D1 backend. |
+| `BP1` | BladeProtocolOne | `Blade-Protocol-One` | Browser-side encrypted website packaging and runtime protocol with authenticated objects, integrity checks, and Service Worker delivery. |
+| `BP1P` | BladeProtocolOneProxy | `Blade-Protocol-One-Proxy` | Portable client and trusted-node proxy system for publishing approved web applications through signed directory manifests. |
+| `BAC` | BladeAccountCard | `Blade-Account-Card` | File-based cryptographic identity system with encrypted credentials, browser-side challenge signing, and a Cloudflare Pages/D1 backend. |
 | `BladeControl` | BladeControl | `Blade-Control` | Self-hosted infrastructure monitoring portal with lightweight device agents, secure enrollment, and real-time inventory. |
 | `BladeWiper` | BladeWiper | `Blade-Wiper` | GitHub repository maintenance tool for rewriting default-branch history and optionally removing non-default refs. |
 | `BladeCore` | BladeCore | `Blade-Core` | Locally bundled foundation for Chromium extensions: shared UI, storage, messaging, APIs, diagnostics, and packaging tools. |
