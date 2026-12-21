@@ -10,7 +10,7 @@
 
 ---
 
-This repository contains organization-wide GitHub community health files and the public organization profile.
+TOrganization-wide GitHub community health files, contribution and security guidance, and the public Fading Blade profile.
 
 ## Shared guidance
 
@@ -25,5 +25,15 @@ A repository may provide its own contribution or security policy. Project-specif
 <div align="center">
 
 **Fading Blade** · Built independently. Documented clearly.
+
+</div>
+
+---
+
+<div align="center">
+
+**A Fading Blade project**
+
+[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
 </div>
