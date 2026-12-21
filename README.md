@@ -1,4 +1,4 @@
-# Fading Blade Organization Defaults
+# FadingBladeOrganizationDefaults
 
 <div align="center">
 
@@ -10,7 +10,7 @@
 
 ---
 
-TOrganization-wide GitHub community health files, contribution and security guidance, and the public Fading Blade profile.
+Organization-wide GitHub community health files, contribution and security guidance, and the public Fading Blade profile.
 
 ## Shared guidance
 
@@ -23,18 +23,14 @@ A repository may provide its own contribution or security policy. Project-specif
 
 ---
 
-<div align="center">
-
-**Fading Blade** · Built independently. Documented clearly.
-
-</div>
+---
 
 ---
 
 <div align="center">
 
-**A Fading Blade project**
+**FADING BLADE · SOFTWARE**
 
-[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+[Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
 </div>
