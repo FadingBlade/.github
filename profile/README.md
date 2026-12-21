@@ -19,9 +19,9 @@ Our projects are designed to be understandable, maintainable, and useful outside
 | Project | Purpose |
 |---|---|
 | [BladeControl](https://github.com/FadingBlade/BladeControl) | Self-hosted infrastructure monitoring portal and lightweight device agents. |
-| [BladeProtocolOne (BP1)](https://github.com/FadingBlade/BP1) | Browser-side encrypted website packaging and runtime protocol. |
-| [BladeProtocolOneProxy (BP1P)](https://github.com/FadingBlade/BP1P) | Portable client and trusted-node proxy system for approved web applications. |
-| [BladeAccountCard (BAC)](https://github.com/FadingBlade/BAC) | File-based cryptographic identity and authentication system. |
+| [BladeProtocolOne](https://github.com/FadingBlade/BP1) | Browser-side encrypted website packaging and runtime protocol. |
+| [BladeProtocolOneProxy](https://github.com/FadingBlade/BP1P) | Portable client and trusted-node proxy system for approved web applications. |
+| [BladeAccountCard](https://github.com/FadingBlade/BAC) | File-based cryptographic identity and authentication system. |
 | [BladeCore](https://github.com/FadingBlade/BladeCore) | Shared local foundation and tooling for Chromium-based browser extensions. |
 | [BladeOS](https://github.com/FadingBlade/BladeOS) | Ubuntu-based XFCE live Linux image with Fading Blade utilities. |
 | [FadingBladeWebsite](https://github.com/FadingBlade/BladeWeb) | Public organization website and project landing page. |
