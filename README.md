@@ -23,10 +23,6 @@ A repository may provide its own contribution or security policy. Project-specif
 
 ---
 
----
-
----
-
 <div align="center">
 
 **FADING BLADE · SOFTWARE**
